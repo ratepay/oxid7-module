@@ -6,13 +6,16 @@
 |Author | `Fatchip GmbH`
 |Prefix | `pi`
 |Shop Version | `CE/PE` `CE/PE/EE` `7.0.x-7.5.x`
-|Version | `1.0.5`
+|Version | `1.0.6`
 |Link | http://www.ratepay.com
 |Mail | integration@ratepay.com
 |Full Documentation | [click here](https://docs.ratepay.com/docs/developer/shop_modules/oxid/ratepay_payment_plugin_for_oxid/)|
 |Legal Disclaimer   | [click here](https://docs.ratepay.com/docs/developer/shop_modules/overview/)| 
 
 ## Changelog
+
+### Version 1.0.6 - Released 2026-11-03
+* Update: customization of SEPA direct debit texts
 
 ### Version 1.0.5 - Released 2026-08-03
 * Fix: rounding issue when calculating total price after refunding
