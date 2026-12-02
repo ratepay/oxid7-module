@@ -9,7 +9,7 @@
     "payment"
   ],
   "homepage": "https://www.ratepay.com/",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "license": "MIT",
   "extra": {
     "oxideshop": {
@@ -22,7 +22,7 @@
     "lib-openssl": ">=1.0.1",
     "ext-curl": "*",
     "ext-openssl": "*",
-    "ratepay/php-library": "^1.8.5"
+    "ratepay/php-library": "^2.0.2"
   },
   "autoload": {
     "psr-4": {

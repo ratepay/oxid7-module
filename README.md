@@ -6,7 +6,7 @@
 |Author | `Fatchip GmbH`
 |Prefix | `pi`
 |Shop Version | `CE/PE` `CE/PE/EE` `7.0.x-7.5.x`
-|Version | `1.0.6`
+|Version | `1.0.7`
 |Link | http://www.ratepay.com
 |Mail | integration@ratepay.com
 |Full Documentation | [click here](https://docs.ratepay.com/docs/developer/shop_modules/oxid/ratepay_payment_plugin_for_oxid/)|
@@ -14,11 +14,14 @@
 
 ## Changelog
 
+### Version 1.0.7 - Released 2026-12-02
+* Update : update ratepay/php-library to version 2.0.2
+
 ### Version 1.0.6 - Released 2026-11-03
-* Update: customization of SEPA direct debit texts
+* Update : customization of SEPA direct debit texts
 
 ### Version 1.0.5 - Released 2026-08-03
-* Fix: rounding issue when calculating total price after refunding
+* Fix : rounding issue when calculating total price after refunding
 
 ### Version 1.0.4 - Released 2026-06-11
 * Fix : Init session for calculator calls
